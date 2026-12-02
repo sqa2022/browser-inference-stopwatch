@@ -1,0 +1,20 @@
+{
+  "name": "browser-inference-stopwatch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Measure how promptly a web page can stop publishing predictions when an inference workload is superseded.",
+  "license": "MIT",
+  "scripts": {
+    "prestart": "node setup-model.mjs",
+    "start": "node server.mjs",
+    "pretest": "node setup-model.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

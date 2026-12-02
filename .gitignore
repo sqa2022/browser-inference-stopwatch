@@ -1,0 +1,3 @@
+node_modules/
+results.local.json
+mnist-12.onnx

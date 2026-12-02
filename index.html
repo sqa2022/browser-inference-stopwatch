@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser Inference Stopwatch</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:,">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Browser Inference Stopwatch</h1>
+    <p>How many old predictions does a page commit after a newer input is requested? Compare two ways to schedule the same digit classifier.</p>
+    <button id="run" type="button">Run comparison</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div class="scroll">
+      <table hidden>
+        <caption>Single-threaded ONNX Runtime Web · WASM</caption>
+        <thead><tr><th scope="col">Scheduling</th><th scope="col">Stop delivery (ms)</th><th scope="col">Old results after request</th><th scope="col">Total old results</th><th scope="col">Next digit</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <details>
+      <summary>What the stopwatch measures</summary>
+      <p>A worker requests new input after 30 ms. It records when it sends the request. The page records when it handles it and when each prediction finishes. The second run lets the page handle other tasks after each group of eight predictions.</p>
+      <p>Both runs use the same model and original digit drawings. The timer measures delivery of a queued message. Each prediction runs to completion. All assets are served locally when you run the included server.</p>
+    </details>
+  </main>
+</body>
+</html>

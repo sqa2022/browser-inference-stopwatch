@@ -1,0 +1,290 @@
+{
+  "dateUTC": "2026-12-02T00:05:51.979Z",
+  "platform": "win32",
+  "architecture": "x64",
+  "runtime": "1.31.1",
+  "provider": "wasm",
+  "threads": 1,
+  "runtimeProxy": false,
+  "modelSha256": "5c688690f8bacf667d4c2074af5ad0646ca328d7ab03eccf944a65b320171bdd",
+  "browsers": [
+    {
+      "channel": "chrome",
+      "version": "158.0.8127.88",
+      "control": {
+        "yieldEvery": 0,
+        "limit": 1,
+        "delayMs": 100,
+        "warmLabels": [
+          0,
+          1
+        ],
+        "recoveredLabel": 1,
+        "wrongLabels": 0,
+        "predictions": 1,
+        "predictionsAfterStopSent": 0,
+        "predictionsAfterStopHandled": 0,
+        "stopDeliveryMs": 0.000244140625,
+        "actualTimerMs": 114.2998046875,
+        "loopMs": 0.599853515625,
+        "recoveryInferenceMs": 0.39990234375
+      },
+      "batches": [
+        [
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2158,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 151.7998046875,
+            "actualTimerMs": 30.89990234375,
+            "loopMs": 182.699951171875,
+            "recoveryInferenceMs": 0.300048828125
+          },
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 0,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0.10009765625,
+            "actualTimerMs": 30.5,
+            "loopMs": 33.5,
+            "recoveryInferenceMs": 0.10009765625
+          }
+        ],
+        [
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 0,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0,
+            "actualTimerMs": 30.7001953125,
+            "loopMs": 34.199951171875,
+            "recoveryInferenceMs": 0.39990234375
+          },
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2047,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 135.699951171875,
+            "actualTimerMs": 30.699951171875,
+            "loopMs": 166.5,
+            "recoveryInferenceMs": 0.2001953125
+          }
+        ],
+        [
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2043,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 135.10009765625,
+            "actualTimerMs": 30.10009765625,
+            "loopMs": 165.099853515625,
+            "recoveryInferenceMs": 0.10009765625
+          },
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 0,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0.099853515625,
+            "actualTimerMs": 30.199951171875,
+            "loopMs": 34.400146484375,
+            "recoveryInferenceMs": 0.199951171875
+          }
+        ]
+      ],
+      "uiPassed": true
+    },
+    {
+      "channel": "msedge",
+      "version": "158.0.4370.45",
+      "control": {
+        "yieldEvery": 0,
+        "limit": 1,
+        "delayMs": 100,
+        "warmLabels": [
+          0,
+          1
+        ],
+        "recoveredLabel": 1,
+        "wrongLabels": 0,
+        "predictions": 1,
+        "predictionsAfterStopSent": 0,
+        "predictionsAfterStopHandled": 0,
+        "stopDeliveryMs": 0.10009765625,
+        "actualTimerMs": 114.5,
+        "loopMs": 0.39990234375,
+        "recoveryInferenceMs": 0.300048828125
+      },
+      "batches": [
+        [
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2182,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 160.80029296875,
+            "actualTimerMs": 30.199951171875,
+            "loopMs": 190.800048828125,
+            "recoveryInferenceMs": 0.199951171875
+          },
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 0,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0,
+            "actualTimerMs": 30.900146484375,
+            "loopMs": 35.10009765625,
+            "recoveryInferenceMs": 0.199951171875
+          }
+        ],
+        [
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 7,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0.599853515625,
+            "actualTimerMs": 30.400146484375,
+            "loopMs": 35.5,
+            "recoveryInferenceMs": 0.10009765625
+          },
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2073,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 144.500244140625,
+            "actualTimerMs": 30.2998046875,
+            "loopMs": 174.7001953125,
+            "recoveryInferenceMs": 0.099853515625
+          }
+        ],
+        [
+          {
+            "yieldEvery": 0,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 2500,
+            "predictionsAfterStopSent": 2058,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 141.500244140625,
+            "actualTimerMs": 30.89990234375,
+            "loopMs": 172.199951171875,
+            "recoveryInferenceMs": 0.199951171875
+          },
+          {
+            "yieldEvery": 8,
+            "limit": 2500,
+            "delayMs": 30,
+            "warmLabels": [
+              0,
+              1
+            ],
+            "recoveredLabel": 1,
+            "wrongLabels": 0,
+            "predictions": 96,
+            "predictionsAfterStopSent": 0,
+            "predictionsAfterStopHandled": 0,
+            "stopDeliveryMs": 0.10009765625,
+            "actualTimerMs": 30.2998046875,
+            "loopMs": 34.60009765625,
+            "recoveryInferenceMs": 0.199951171875
+          }
+        ]
+      ],
+      "uiPassed": true
+    }
+  ]
+}
